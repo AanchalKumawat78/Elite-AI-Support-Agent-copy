@@ -1,0 +1,26 @@
+[
+    {
+        "title": "Domain Connection",
+        "content": "To connect your domain to hosting, you must update the Name Servers (NS) at your registrar. Use ns1.examplehosting.com and ns2.examplehosting.com. Changes can take 24-48 hours to propagate.",
+        "category": "Domain",
+        "tags": ["dns", "nameservers", "propagation"]
+    },
+    {
+        "title": "Email Setup",
+        "content": "Configure your email client using IMAP for incoming (Port 993, SSL) and SMTP for outgoing (Port 465, SSL). The server name is usually mail.yourdomain.com.",
+        "category": "Email",
+        "tags": ["imap", "smtp", "outlook", "iphone"]
+    },
+    {
+        "title": "WordPress 404 Errors",
+        "content": "If you see 404 errors on subpages, go to Settings > Permalinks and click 'Save Changes' to regenerate your .htaccess file.",
+        "category": "CMS",
+        "tags": ["wordpress", "404", "htaccess"]
+    },
+    {
+        "title": "SSL Installation",
+        "content": "Free SSL certificates are available via 'AutoSSL' in cPanel. Ensure your domain points to the server IP before running AutoSSL.",
+        "category": "Security",
+        "tags": ["ssl", "https", "security"]
+    }
+]
